@@ -1,3 +1,5 @@
+package Dynamic_programming;
+
 public class houseRobber1 {
     public int rob(int[] nums) {
         int n = nums.length;
